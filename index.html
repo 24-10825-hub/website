@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoKyung's Mystic Lounge | 차보경 포트폴리오</title>
+    <meta name="description" content="경제학과/마케팅학과 지망 고등학생 차보경의 포트폴리오. 사주/타로 신비로운 라운지와 경제/마케팅 타이쿤 게임을 체험해보세요!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glowing Background Orbs -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="glass-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-mystic">BoKyung's</span>
+                <span class="logo-market">Mystic Lounge</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active" data-tab="home"><i data-lucide="home"></i> 홈</a>
+                <a href="#profile" class="nav-link" data-tab="profile"><i data-lucide="user"></i> 프로필</a>
+                <a href="#lounge" class="nav-link" data-tab="lounge"><i data-lucide="sparkles"></i> 미스틱 라운지</a>
+                <a href="#game" class="nav-link" data-tab="game"><i data-lucide="trending-up"></i> 경제 게임</a>
+                <a href="#guestbook" class="nav-link" data-tab="guestbook"><i data-lucide="message-square"></i> 방명록</a>
+            </nav>
+            <div class="nav-toggle" id="navToggle">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#home" class="mobile-link active" data-tab="home"><i data-lucide="home"></i> 홈</a>
+        <a href="#profile" class="mobile-link" data-tab="profile"><i data-lucide="user"></i> 프로필</a>
+        <a href="#lounge" class="mobile-link" data-tab="lounge"><i data-lucide="sparkles"></i> 미스틱 라운지</a>
+        <a href="#game" class="mobile-link" data-tab="game"><i data-lucide="trending-up"></i> 경제 게임</a>
+        <a href="#guestbook" class="mobile-link" data-tab="guestbook"><i data-lucide="message-square"></i> 방명록</a>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-content">
+
+        <!-- 1. HOME SECTION -->
+        <section id="home" class="tab-content active-section">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <span class="badge">ISFP 마케터 & 사주 리더</span>
+                    <h1>시장의 <span class="text-gradient">흐름</span>을 짚고,<br>사람의 <span class="text-gradient-mystic">마음</span>을 읽다.</h1>
+                    <p class="hero-desc">
+                        안녕하세요! 경제학과와 마케팅학과를 꿈꾸는 고등학생 <strong>차보경</strong>입니다. 
+                        수치 속의 경제 트렌드를 분석하는 이성과 타로/사주를 통해 사람의 심리를 읽는 감성, 
+                        이 두 가지 무기로 세상을 매혹시킬 준비를 하고 있습니다.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#profile" class="btn btn-primary" onclick="switchSection('profile')"><i data-lucide="arrow-right"></i> 포트폴리오 보기</a>
+                        <a href="#lounge" class="btn btn-secondary" onclick="switchSection('lounge')"><i data-lucide="sparkles"></i> 사주&타로 보기</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card-wrapper">
+                        <!-- Glassmorphic Profile Card -->
+                        <div class="profile-card glass-card">
+                            <div class="profile-avatar-container">
+                                <svg viewBox="0 0 100 100" class="profile-avatar" id="profileImg">
+                                    <defs>
+                                        <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="hsl(270, 80%, 70%)" />
+                                            <stop offset="100%" stop-color="hsl(45, 90%, 60%)" />
+                                        </linearGradient>
+                                    </defs>
+                                    <circle cx="50" cy="50" r="48" fill="url(#avatarGrad)" />
+                                    <!-- Beautiful mystical star geometry -->
+                                    <polygon points="50,15 58,38 82,38 62,52 70,75 50,60 30,75 38,52 18,38 42,38" fill="hsl(240, 20%, 6%)" />
+                                    <circle cx="50" cy="50" r="18" fill="url(#avatarGrad)" />
+                                    <text x="50" y="55" font-family="'Cinzel', serif" font-weight="900" font-size="14" fill="hsl(240, 20%, 6%)" text-anchor="middle">BK</text>
+                                    <!-- Tiny stars -->
+                                    <circle cx="28" cy="28" r="1.5" fill="#fff" />
+                                    <circle cx="72" cy="28" r="1.5" fill="#fff" />
+                                    <circle cx="50" cy="78" r="2" fill="#fff" />
+                                </svg>
+                                <div class="avatar-glow"></div>
+                            </div>
+                            <h3>차보경 (BoKyung Cha)</h3>
+                            <p class="profile-subtitle">High School Student | ISFP</p>
+                            
+                            <div class="profile-skills">
+                                <span class="skill-tag"><i data-lucide="line-chart"></i> 경제학</span>
+                                <span class="skill-tag"><i data-lucide="pie-chart"></i> 마케팅</span>
+                                <span class="skill-tag"><i data-lucide="heart"></i> 심리학</span>
+                                <span class="skill-tag"><i data-lucide="moon"></i> 타로 & 사주</span>
+                            </div>
+                            
+                            <div class="profile-stats">
+                                <div class="stat-item">
+                                    <span class="stat-val">ISFP</span>
+                                    <span class="stat-lbl">성향</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-val">100%</span>
+                                    <span class="stat-lbl">진심도</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-val">Lv.99</span>
+                                    <span class="stat-lbl">친화력</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PROFILE SECTION -->
+        <section id="profile" class="tab-content">
+            <div class="section-header">
+                <h2>About <span class="text-gradient">차보경</span></h2>
+                <p>시장을 관통하는 직관과 소비자를 매료시키는 감성</p>
+            </div>
+            
+            <div class="profile-grid">
+                <!-- Academic Passion -->
+                <div class="glass-card grid-item large-card">
+                    <div class="card-icon"><i data-lucide="graduation-cap"></i></div>
+                    <h3>학업적 열정 & 미래의 꿈</h3>
+                    <p class="card-text">
+                        고등학교에 진학한 후, 저는 단순한 소비 행동 뒤에 감춰진 거대한 경제적 메커니즘과 마케팅의 마법에 눈을 떴습니다. 
+                        재화의 효율적 배분을 연구하는 **경제학**과 사람들의 욕망을 창출하고 소통하는 **마케팅학**은 동전의 양면과 같습니다.
+                    </p>
+                    <div class="dream-milestones">
+                        <div class="milestone">
+                            <span class="m-year">NOW</span>
+                            <div class="m-content">
+                                <h4>데이터 분석 및 경제 기초 다지기</h4>
+                                <p>경제 기사 스크랩, 마케팅 트렌드 분석 리포트 작성 및 심리학 스터디 진행 중</p>
+                            </div>
+                        </div>
+                        <div class="milestone">
+                            <span class="m-year">2027~</span>
+                            <div class="m-content">
+                                <h4>경제학 / 마케팅학과 진학</h4>
+                                <p>소비자 행동론, 행동경제학, 데이터 마케팅을 전공하여 마케팅의 이론적 기반 구축</p>
+                            </div>
+                        </div>
+                        <div class="milestone">
+                            <span class="m-year">FUTURE</span>
+                            <div class="m-content">
+                                <h4>인간 중심적 브랜드 마케팅 디렉터</h4>
+                                <p>데이터 분석력과 탁월한 트렌드 감각, 그리고 타로를 통해 얻은 심리학적 감수성으로 마음을 울리는 마케터</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personality & Synergy -->
+                <div class="glass-card grid-item">
+                    <div class="card-icon"><i data-lucide="compass"></i></div>
+                    <h3>성향 분석: ISFP의 힘</h3>
+                    <p class="card-text">
+                        **ISFP (호기심 많은 예술가)** 유형은 따뜻한 감성과 뛰어난 예술적 영감, 높은 공감 능력을 갖추고 있습니다.
+                    </p>
+                    <ul class="isfp-points">
+                        <li><strong>따뜻한 공감:</strong> 소비자의 보이지 않는 불편과 감정을 세심하게 포착합니다.</li>
+                        <li><strong>미적 감각:</strong> 트렌디하고 감각적인 디자인 및 광고 크리에이티브를 창출합니다.</li>
+                        <li><strong>융통성 & 자유로움:</strong> 급변하는 시장 환경과 예측 불가한 경제 변수에 유연하게 대응합니다.</li>
+                    </ul>
+                </div>
+
+                <!-- Occult Connection -->
+                <div class="glass-card grid-item">
+                    <div class="card-icon"><i data-lucide="star"></i></div>
+                    <h3>사주·타로와 마케팅의 융합</h3>
+                    <p class="card-text">
+                        "사주와 타로는 미신이 아니라, **수천 년간 누적된 빅데이터와 인간 심리 상담의 정수**입니다."
+                    </p>
+                    <p class="card-text secondary-text">
+                        타로를 통해 상대방의 고민을 경청하고 사주 명리학을 통해 사람의 타고난 그릇과 시기적 흐름을 짚는 경험은, 
+                        소비자의 근본적 니즈를 정의하고 시장의 사이클을 타는 **마케터의 기획력**과 직결됩니다.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. MYSTIC LOUNGE SECTION (Saju & Tarot Lounge) -->
+        <section id="lounge" class="tab-content">
+            <div class="section-header">
+                <h2>Mystic <span class="text-gradient-mystic">Lounge</span></h2>
+                <p>타로 카드로 미래를 투영하고, 사주 팔자 속 오행으로 서로의 궁합을 연결합니다.</p>
+            </div>
+
+            <!-- Lounge Sub-navigation Tabs -->
+            <div class="lounge-tabs">
+                <button class="lounge-tab-btn active" onclick="switchLoungeTab('tarot')"><i data-lucide="sprout"></i> 타로 데스크</button>
+                <button class="lounge-tab-btn" onclick="switchLoungeTab('saju')"><i data-lucide="calendar"></i> 사주 & 궁합 라운지</button>
+            </div>
+
+            <!-- TAB 1: TAROT DESK -->
+            <div id="lounge-tarot" class="lounge-tab-content active-lounge-tab">
+                <div class="tarot-desk-container">
+                    <div class="tarot-intro">
+                        <h3>타로 데스크 (Tarot Reading)</h3>
+                        <p>차보경의 마케팅 힐링 타로. 현재 고민 중이거나 알고 싶은 주제를 마음에 새기며 신비로운 타로 카드 3장을 차례로 뽑아주세요. (과거 - 현재 - 미래 리딩)</p>
+                        <div class="tarot-actions">
+                            <button id="resetTarotBtn" class="btn btn-secondary" onclick="resetTarot()"><i data-lucide="rotate-ccw"></i> 다시 뽑기</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tarot-cards-board" id="tarotBoard">
+                        <!-- Card 1 -->
+                        <div class="tarot-card-slot" data-index="0">
+                            <div class="tarot-card-inner">
+                                <div class="tarot-card-front">
+                                    <div class="card-pattern">
+                                        <div class="pattern-center"></div>
+                                    </div>
+                                    <span class="slot-label">과거 (Past)</span>
+                                </div>
+                                <div class="tarot-card-back">
+                                    <!-- Dynamic content injected by JS -->
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 2 -->
+                        <div class="tarot-card-slot" data-index="1">
+                            <div class="tarot-card-inner">
+                                <div class="tarot-card-front">
+                                    <div class="card-pattern">
+                                        <div class="pattern-center"></div>
+                                    </div>
+                                    <span class="slot-label">현재 (Present)</span>
+                                </div>
+                                <div class="tarot-card-back">
+                                    <!-- Dynamic content injected by JS -->
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 3 -->
+                        <div class="tarot-card-slot" data-index="2">
+                            <div class="tarot-card-inner">
+                                <div class="tarot-card-front">
+                                    <div class="card-pattern">
+                                        <div class="pattern-center"></div>
+                                    </div>
+                                    <span class="slot-label">미래 (Future)</span>
+                                </div>
+                                <div class="tarot-card-back">
+                                    <!-- Dynamic content injected by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarot Readings Display -->
+                    <div class="tarot-readings glass-card" id="tarotReadings" style="display: none;">
+                        <h3>보경이의 타로 스프레드 분석</h3>
+                        <div class="readings-list">
+                            <div class="reading-step" id="reading-past">
+                                <strong>[과거]</strong> <span class="card-name-title"></span> - <span class="card-text-desc"></span>
+                            </div>
+                            <div class="reading-step" id="reading-present">
+                                <strong>[현재]</strong> <span class="card-name-title"></span> - <span class="card-text-desc"></span>
+                            </div>
+                            <div class="reading-step" id="reading-future">
+                                <strong>[미래]</strong> <span class="card-name-title"></span> - <span class="card-text-desc"></span>
+                            </div>
+                        </div>
+                        <div class="reading-summary-box">
+                            <div class="summary-icon"><i data-lucide="heart-handshake"></i></div>
+                            <div class="summary-txt">
+                                <h4>보경이의 종합 마케팅 조언:</h4>
+                                <p id="tarotSummaryText"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: SAJU & COMPATIBILITY LOUNGE -->
+            <div id="lounge-saju" class="lounge-tab-content">
+                <div class="saju-lounge-grid">
+                    <!-- Column 1: Register Saju Form -->
+                    <div class="glass-card saju-register-card">
+                        <h3><i data-lucide="user-plus"></i> 라운지 멤버 등록</h3>
+                        <p class="sub-desc">사주 오행을 계산하고 라운지 프로필을 등록하세요.</p>
+                        
+                        <form id="sajuForm" class="saju-form" onsubmit="registerSaju(event)">
+                            <div class="form-group">
+                                <label for="sajuName">이름</label>
+                                <input type="text" id="sajuName" placeholder="홍길동" required>
+                            </div>
+                            
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="sajuBirthdate">생년월일 (양력)</label>
+                                    <input type="date" id="sajuBirthdate" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="sajuBirthhour">태어난 시간 (선택)</label>
+                                    <select id="sajuBirthhour">
+                                        <option value="">모름</option>
+                                        <option value="0">자시 (23시 ~ 01시)</option>
+                                        <option value="1">축시 (01시 ~ 03시)</option>
+                                        <option value="2">인시 (03시 ~ 05시)</option>
+                                        <option value="3">묘시 (05시 ~ 07시)</option>
+                                        <option value="4">진시 (07시 ~ 09시)</option>
+                                        <option value="5">사시 (09시 ~ 11시)</option>
+                                        <option value="6">오시 (11시 ~ 13시)</option>
+                                        <option value="7">미시 (13시 ~ 15시)</option>
+                                        <option value="8">신시 (15시 ~ 17시)</option>
+                                        <option value="9">유시 (17시 ~ 19시)</option>
+                                        <option value="10">술시 (19시 ~ 21시)</option>
+                                        <option value="11">해시 (21시 ~ 23시)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block"><i data-lucide="check-circle"></i> 내 사주 등록하기</button>
+                        </form>
+
+                        <!-- Last Registered Info (Visible after registry) -->
+                        <div id="latestSajuDisplay" class="latest-saju-display" style="display: none;">
+                            <div class="divider"></div>
+                            <h4 id="latestSajuTitle">님의 사주 분석</h4>
+                            <!-- Saju 8 Letters Box -->
+                            <div class="saju-eight-box">
+                                <div class="saju-pillar">
+                                    <span class="p-title">시주(時)</span>
+                                    <span class="p-stem" id="stem-hour">?</span>
+                                    <span class="p-branch" id="branch-hour">?</span>
+                                </div>
+                                <div class="saju-pillar">
+                                    <span class="p-title">일주(日)</span>
+                                    <span class="p-stem highlight-stem" id="stem-day">?</span>
+                                    <span class="p-branch" id="branch-day">?</span>
+                                </div>
+                                <div class="saju-pillar">
+                                    <span class="p-title">월주(月)</span>
+                                    <span class="p-stem" id="stem-month">?</span>
+                                    <span class="p-branch" id="branch-month">?</span>
+                                </div>
+                                <div class="saju-pillar">
+                                    <span class="p-title">년주(年)</span>
+                                    <span class="p-stem" id="stem-year">?</span>
+                                    <span class="p-branch" id="branch-year">?</span>
+                                </div>
+                            </div>
+
+                            <!-- Elemental Distribution -->
+                            <div class="elemental-chart">
+                                <h5>나의 오행(五行) 에너지 분포</h5>
+                                <div class="elemental-bars" id="elementalBars">
+                                    <!-- Injected by JS -->
+                                </div>
+                            </div>
+
+                            <!-- Saju Economic Destiny Analysis -->
+                            <div class="saju-destiny-text" id="sajuDestinyText">
+                                <!-- Injected by JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Lounge Members & Compatibility Matrix -->
+                    <div class="glass-card saju-lounge-members-card">
+                        <div class="lounge-header">
+                            <h3><i data-lucide="users"></i> 미스틱 멤버스 라운지</h3>
+                            <span class="members-count" id="membersCount">총 3명</span>
+                        </div>
+                        <p class="sub-desc">사주가 저장된 멤버들입니다. **2명의 멤버를 차례로 클릭**하여 궁합을 분석해 보세요!</p>
+
+                        <!-- Members List Grid -->
+                        <div class="members-grid-scroll">
+                            <div class="members-grid" id="membersGrid">
+                                <!-- Pre-populated and local storage members injected by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Compatibility Show Case -->
+                        <div class="compatibility-result-box" id="compatBox" style="display: none;">
+                            <div class="divider"></div>
+                            <div class="compat-header">
+                                <h3><i data-lucide="flame"></i> 실시간 소셜 궁합 분석</h3>
+                                <button class="btn-text-close" onclick="closeCompat()"><i data-lucide="x"></i> 닫기</button>
+                            </div>
+                            
+                            <div class="compat-avatars">
+                                <div class="compat-member" id="compat-member-1">
+                                    <span class="c-name">이름1</span>
+                                    <span class="c-mbti">ISFP</span>
+                                    <div class="c-element-badge">목(木)</div>
+                                </div>
+                                <div class="compat-versus">
+                                    <div class="heart-pulse-box">
+                                        <i data-lucide="heart" class="pulse-heart"></i>
+                                    </div>
+                                    <span class="compat-score" id="compatScore">95%</span>
+                                </div>
+                                <div class="compat-member" id="compat-member-2">
+                                    <span class="c-name">이름2</span>
+                                    <span class="c-mbti">ENTJ</span>
+                                    <div class="c-element-badge">금(金)</div>
+                                </div>
+                            </div>
+
+                            <!-- Compatibility Report -->
+                            <div class="compat-report glass-inner-card">
+                                <h4><i data-lucide="file-text"></i> 보경's 특수 케미 리포트</h4>
+                                <div class="compat-details" id="compatDetails">
+                                    <!-- Injected by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ECONOMICS GAME SECTION -->
+        <section id="game" class="tab-content">
+            <div class="section-header">
+                <h2>Lemonade & Stock <span class="text-gradient">Tycoon</span></h2>
+                <p>7일 동안 날씨에 맞는 마케팅 전략을 설계하고 주식을 투자하여 최고 자산가 등급에 도전하세요!</p>
+            </div>
+
+            <!-- Start Screen -->
+            <div id="game-start-screen" class="glass-card game-intro-card">
+                <div class="game-intro-icon"><i data-lucide="store"></i></div>
+                <h3>레모네이드 & 주식 시뮬레이터</h3>
+                <p class="game-desc">
+                    당신에게는 7일간의 시간이 주어집니다. 초기 자금 <strong>10,000원</strong>을 바탕으로 시작해 보세요.<br>
+                    <strong>레모네이드 가판대</strong>를 열어 매일 날씨 예보에 맞게 재료의 배합(마케팅 레시피)과 가격을 설정하고,<br>
+                    <strong>가상 주식 시장</strong>에서 실시간 급변하는 경제 뉴스를 힌트 삼아 주식을 사고팔며 시드머니를 크게 굴려보세요!<br>
+                    보경이가 고안해낸 치밀한 소비자 행동 알고리즘이 적용되어 있습니다.
+                </p>
+                <button class="btn btn-primary btn-large" onclick="startGame()"><i data-lucide="play"></i> 시뮬레이션 시작하기</button>
+            </div>
+
+            <!-- Main Play Board -->
+            <div id="game-play-board" class="game-board-grid" style="display: none;">
+                <!-- Column 1: Lemonade Shop Dashboard -->
+                <div class="glass-card game-panel-card">
+                    <div class="panel-header">
+                        <h3><i data-lucide="store"></i> 레모네이드 가판대 마케팅</h3>
+                        <span class="panel-badge-weather" id="game-weather-badge"><i data-lucide="sun"></i> 맑음 (25°C)</span>
+                    </div>
+
+                    <!-- Step 1: Ingredient Shopping -->
+                    <div class="game-sub-section">
+                        <h4>1단계: 원자재 구매</h4>
+                        <p class="sub-text">품목별 시세는 날씨와 뉴스에 따라 변동됩니다.</p>
+                        <div class="market-shop-grid">
+                            <div class="shop-item">
+                                <span class="item-name">🍋 레몬</span>
+                                <span class="item-price" id="lemon-price">개당 200원</span>
+                                <span class="item-owned" id="lemon-owned">보유: 0개</span>
+                                <div class="shop-actions">
+                                    <button class="btn-mini" onclick="buyIngredient('lemon')">구매</button>
+                                </div>
+                            </div>
+                            <div class="shop-item">
+                                <span class="item-name">🍬 설탕</span>
+                                <span class="item-price" id="sugar-price">컵당 50원</span>
+                                <span class="item-owned" id="sugar-owned">보유: 0컵</span>
+                                <div class="shop-actions">
+                                    <button class="btn-mini" onclick="buyIngredient('sugar')">구매</button>
+                                </div>
+                            </div>
+                            <div class="shop-item">
+                                <span class="item-name">❄️ 얼음</span>
+                                <span class="item-price" id="ice-price">개당 30원</span>
+                                <span class="item-owned" id="ice-owned">보유: 0개</span>
+                                <div class="shop-actions">
+                                    <button class="btn-mini" onclick="buyIngredient('ice')">구매</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Recipe & Pricing Marketing Strategy -->
+                    <div class="game-sub-section">
+                        <h4>2단계: 마케팅 전략 수립 (레시피 & 가격)</h4>
+                        <p class="sub-text">날씨에 맞는 완벽한 밸런스가 판매율을 극대화합니다.</p>
+                        
+                        <div class="strategy-sliders">
+                            <!-- Lemon per cup -->
+                            <div class="slider-group">
+                                <div class="slider-lbl">
+                                    <span>컵당 레몬 배합량</span>
+                                    <strong id="recipe-lemon-val">2개</strong>
+                                </div>
+                                <input type="range" id="slider-recipe-lemon" min="1" max="5" value="2" oninput="updateStrategyValues()">
+                            </div>
+                            
+                            <!-- Sugar per cup -->
+                            <div class="slider-group">
+                                <div class="slider-lbl">
+                                    <span>컵당 설탕 배합량</span>
+                                    <strong id="recipe-sugar-val">2컵</strong>
+                                </div>
+                                <input type="range" id="slider-recipe-sugar" min="1" max="5" value="2" oninput="updateStrategyValues()">
+                            </div>
+
+                            <!-- Ice per cup -->
+                            <div class="slider-group">
+                                <div class="slider-lbl">
+                                    <span>컵당 얼음 배합량</span>
+                                    <strong id="recipe-ice-val">3개</strong>
+                                </div>
+                                <input type="range" id="slider-recipe-ice" min="0" max="6" value="3" oninput="updateStrategyValues()">
+                            </div>
+
+                            <!-- Pricing per cup -->
+                            <div class="slider-group">
+                                <div class="slider-lbl">
+                                    <span>컵당 판매 가격</span>
+                                    <strong id="pricing-val">500원</strong>
+                                </div>
+                                <input type="range" id="slider-price" min="100" max="1500" step="50" value="500" oninput="updateStrategyValues()">
+                            </div>
+
+                            <!-- Marketing/Advertising Budget -->
+                            <div class="slider-group">
+                                <div class="slider-lbl">
+                                    <span>일일 홍보비 지출</span>
+                                    <strong id="marketing-val">100원</strong>
+                                </div>
+                                <input type="range" id="slider-marketing" min="0" max="2000" step="50" value="100" oninput="updateStrategyValues()">
+                            </div>
+                        </div>
+
+                        <div class="cost-estimate-card">
+                            <span class="est-lbl">예상 컵당 제조원가: <strong id="cost-per-cup">390원</strong></span>
+                            <span class="est-lbl">최대 생산 가능량: <strong id="max-production">0컵</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: Stocks & Market News -->
+                <div class="game-right-board">
+                    <!-- Top stats bar -->
+                    <div class="glass-card game-stats-bar">
+                        <div class="g-stat">
+                            <span class="gs-lbl">진행 날짜</span>
+                            <span class="gs-val text-gradient" id="game-day">DAY 1 / 7</span>
+                        </div>
+                        <div class="g-stat">
+                            <span class="gs-lbl">소지 현금</span>
+                            <span class="gs-val" id="game-cash">10,000원</span>
+                        </div>
+                        <div class="g-stat">
+                            <span class="gs-lbl">총 자산 가치</span>
+                            <span class="gs-val text-gradient-mystic" id="game-assets">10,000원</span>
+                        </div>
+                    </div>
+
+                    <!-- Market News Desk -->
+                    <div class="glass-card news-desk-card">
+                        <h3><i data-lucide="newspaper"></i> 모닝 경제 뉴스 데스크</h3>
+                        <div class="news-ticker-box">
+                            <p class="news-content" id="news-headline">"첫 영업일 개시! 오늘 레모네이드 가판대 마케팅과 가상 주식 거래가 가능합니다."</p>
+                        </div>
+                    </div>
+
+                    <!-- Mock Stock Exchange -->
+                    <div class="glass-card stock-exchange-card">
+                        <h3><i data-lucide="line-chart"></i> 보경 가상 증권 거래소</h3>
+                        <div class="stocks-table-wrapper">
+                            <table class="stocks-table">
+                                <thead>
+                                    <tr>
+                                        <th>종목명</th>
+                                        <th>현재가</th>
+                                        <th>전일대비</th>
+                                        <th>보유 수량</th>
+                                        <th>거래</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="stocks-list">
+                                    <!-- Injected by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- End of Day trigger -->
+                    <button class="btn btn-primary btn-block btn-massive" onclick="endDayAndSimulate()"><i data-lucide="arrow-right-circle"></i> 오늘 하루 장사 시작 & 하루 마감하기</button>
+                </div>
+            </div>
+
+            <!-- Daily Summary Modal -->
+            <div id="game-summary-modal" class="modal-overlay" style="display: none;">
+                <div class="modal-content glass-card">
+                    <h2><i data-lucide="pie-chart"></i> 하루 결산 보고서</h2>
+                    <h3 id="modal-day-title" class="text-gradient">DAY 1 결산</h3>
+                    <div class="divider"></div>
+
+                    <div class="summary-results-grid">
+                        <div class="summary-card">
+                            <h4>레모네이드 영업 결과</h4>
+                            <ul class="result-details-list">
+                                <li>제조한 컵 수: <strong id="res-cups-made">0컵</strong></li>
+                                <li>실제 판매된 컵 수: <strong id="res-cups-sold">0컵</strong></li>
+                                <li>총 매출액: <strong id="res-sales-rev">0원</strong></li>
+                                <li>순이익(매출 - 원자재 - 광고비): <strong id="res-sales-profit">0원</strong></li>
+                            </ul>
+                        </div>
+                        <div class="summary-card">
+                            <h4>현재 자산 현황</h4>
+                            <ul class="result-details-list">
+                                <li>남은 재고 레몬: <strong id="res-lemon-stock">0개</strong></li>
+                                <li>소지 현금: <strong id="res-cash">0원</strong></li>
+                                <li>보유 주식 평가액: <strong id="res-stock-val">0원</strong></li>
+                                <li>총 자산 평가 가치: <strong id="res-net-worth" class="text-gradient-mystic">0원</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="summary-feedback-box">
+                        <div class="feedback-icon"><i data-lucide="lightbulb"></i></div>
+                        <p id="res-feedback-text">"기본 레시피의 맛이 무난했지만, 날씨에 맞는 정밀 타겟 마케팅이 아쉽네요. 다음 날에는 날씨와 주식 동향을 면밀히 분석하세요!"</p>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="closeSummaryModal()"><i data-lucide="check"></i> 다음 날 준비하기</button>
+                </div>
+            </div>
+
+            <!-- Game Over Screen -->
+            <div id="game-over-screen" class="glass-card game-over-card" style="display: none;">
+                <div class="trophy-icon"><i data-lucide="trophy"></i></div>
+                <h2>시뮬레이션 종료</h2>
+                <p>7일간의 경제 정복기가 끝났습니다. 당신의 투자 및 경영 성적은 다음과 같습니다.</p>
+                
+                <div class="final-scores-card">
+                    <div class="final-score-item">
+                        <span class="fs-label">최종 획득 자산</span>
+                        <strong id="final-assets-val" class="text-gradient-mystic">50,000원</strong>
+                    </div>
+                    <div class="final-score-item">
+                        <span class="fs-label">수익률</span>
+                        <strong id="final-roi-val" class="text-gradient">400%</strong>
+                    </div>
+                    <div class="final-score-item">
+                        <span class="fs-label">보경's 평가 등급</span>
+                        <strong id="final-tier-val" style="color: hsl(45, 90%, 60%);">S등급: 레전드 워렌 버핏</strong>
+                    </div>
+                </div>
+
+                <div class="tier-analysis-box">
+                    <p id="final-tier-desc">"당신은 마케팅과 투자 모두에서 비범한 감각을 보여주었습니다! 차보경과 함께 경제 동업자로 나서기에 충분한 인재군요!"</p>
+                </div>
+
+                <div class="game-over-actions">
+                    <button class="btn btn-primary" onclick="restartGame()"><i data-lucide="rotate-ccw"></i> 다시 도전하기</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. GUESTBOOK SECTION -->
+        <section id="guestbook" class="tab-content">
+            <div class="section-header">
+                <h2>Guestbook & <span class="text-gradient">Feedback</span></h2>
+                <p>보경이를 응원하는 한마디나 사이트 체험 소감을 남겨주세요!</p>
+            </div>
+
+            <div class="guestbook-container">
+                <!-- Write Post -->
+                <div class="glass-card write-card">
+                    <h3><i data-lucide="edit-3"></i> 응원 한마디 남기기</h3>
+                    <form id="guestbookForm" onsubmit="writeGuestbook(event)">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="gbName">이름</label>
+                                <input type="text" id="gbName" placeholder="방문자" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gbMbti">나의 MBTI</label>
+                                <select id="gbMbti">
+                                    <option value="">모름</option>
+                                    <option value="INTJ">INTJ</option>
+                                    <option value="INTP">INTP</option>
+                                    <option value="ENTJ">ENTJ</option>
+                                    <option value="ENTP">ENTP</option>
+                                    <option value="INFJ">INFJ</option>
+                                    <option value="INFP">INFP</option>
+                                    <option value="ENFJ">ENFJ</option>
+                                    <option value="ENFP">ENFP</option>
+                                    <option value="ISTJ">ISTJ</option>
+                                    <option value="ISFJ">ISFJ</option>
+                                    <option value="ESTJ">ESTJ</option>
+                                    <option value="ESFJ">ESFJ</option>
+                                    <option value="ISTP">ISTP</option>
+                                    <option value="ISFP">ISFP</option>
+                                    <option value="ESTP">ESTP</option>
+                                    <option value="ESFP">ESFP</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gbContent">메시지</label>
+                            <textarea id="gbContent" rows="4" placeholder="차보경님의 마케팅 블로그와 타로가 정말 멋집니다! 꼭 원하는 경제학과/마케팅학과 가시길 응원해요!" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary"><i data-lucide="send"></i> 등록하기</button>
+                    </form>
+                </div>
+
+                <!-- Feed Grid -->
+                <div class="guestbook-feed-container">
+                    <h3><i data-lucide="messages-square"></i> 방명록 피드</h3>
+                    <div class="guestbook-feed" id="guestbookFeed">
+                        <!-- Injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 차보경 (Cha BoKyung). All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#" onclick="alert('차보경님의 이메일: bokyung@mysticlounge.io (가상)')"><i data-lucide="mail"></i> 연락처</a>
+                <a href="#lounge" onclick="switchSection('lounge')"><i data-lucide="sparkles"></i> 무료 사주</a>
+                <a href="#game" onclick="switchSection('game')"><i data-lucide="trending-up"></i> 주식 시뮬레이션</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Import Logic -->
+    <script src="app.js"></script>
+    <script>
+        // Init Lucide Icons on load
+        lucide.createIcons();
+    </script>
+</body>
+</html>
